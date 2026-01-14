@@ -21,6 +21,18 @@ Project layout (example)
 README.md
 Makefile
 ```
+```
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        15-01-2026  01:03 AM                .git
+d-----        13-01-2026  01:59 PM                .vscode
+d-----        13-01-2026  11:50 PM                backend
+d-----        13-01-2026  01:59 PM                frontend_web
+-a----        07-01-2026  06:09 PM           3043 fix_data.py
+-a----        15-01-2026  12:03 AM           2976 README.md
+-a----        07-01-2026  05:35 PM           1780 Walkthrough.md
+-a----        15-01-2026  12:03 AM           1151 weather.h
+```> 
 
 Components
 - main.c
